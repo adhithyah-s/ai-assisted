@@ -1,0 +1,10 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #111827;
+  background: #f3f4f6;
+  line-height: 1.5;
+}
+body { margin: 0; padding: 1rem; }
+.card { max-width: 40rem; margin: 4rem auto; padding: 2rem; background: white; border-radius: 0.5rem; }
+button { font: inherit; padding: 0.5rem 1rem; cursor: pointer; }
+button:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
