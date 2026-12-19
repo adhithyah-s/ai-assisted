@@ -19,4 +19,4 @@ class TestConfig(Config):
     TESTING = True
     SQLALCHEMY_DATABASE_URI = "sqlite:///:memory:"
     SECRET_KEY = "test-only-secret"
-    JWT_SECRET_KEY = "test-only-jwt-secret"
+    JWT_SECRET_KEY = "test-only-jwt-secret-at-least-32-bytes"

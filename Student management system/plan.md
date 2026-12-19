@@ -7,7 +7,7 @@ An admin will create a student record and login account together, manage courses
 Students will sign in to view their own profile, courses and results. Flask will enforce access to each record.<br>
 The live demo will follow one new student from registration to the results they can see after signing in.
 
-**Status** · Planning only. All build and test tasks are open.
+**Status** · Implementation in progress. Core routes and screens are present; release verification and the outstanding items in the progress log remain open.
 
 [Scope](#2-scope-and-time-budget) · [Technical decisions](#3-technical-decisions) · [Milestones](#4-milestones) · [Verification](#5-verification-and-demo) · [Risks](#6-risks-and-open-points) · [Progress log](#7-progress-log)
 
@@ -493,6 +493,16 @@ Prove a second person can set up the project, run the checks and follow the five
 | “Today” near midnight | For the local demo, use the same machine-local calendar date on the client and server for attendance. Verify yesterday, today and tomorrow around midnight. The guides specify UTC timestamps but leave the college time zone open. |
 
 ## 7. Progress log
+
+### 19 December 2026 · Implementation and automated checks
+
+Implemented the student and course records, login and portal UI, enrollments, attendance, marks, dashboard and seed script. Added backend coverage for role access, record validation, enrollment, attendance, grades and cascade deletion. Twenty-five pytest cases passed; frontend lint and the production build passed. An isolated seeded API returned 28 active students, 10 courses, 110 enrollments and five departments; the frontend server returned HTTP 200.
+
+Browser automation was unavailable, so the manual checklist, responsive and accessibility checks, screenshots and demo rehearsal are not yet verified. React Router 6 has npm audit findings whose available fix is v7, contrary to the plan's required major version. The service-layer and client-validation requirements, broader acceptance tests, and a full maintainability review also remain open. Do not mark milestones complete until their running-app checks pass.
+
+### 19 December 2026 · Authentication work in progress
+
+Added a user model and API routes for login, session restoration and password changes. Added tests for authentication and inactive users. The student model and its profile, the login UI, seed data, role-protected application routes and all remaining milestones are still outstanding. Do not treat M1 as complete.
 
 ### 18 December 2026 · M0
 
